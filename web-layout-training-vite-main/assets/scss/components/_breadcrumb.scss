@@ -16,3 +16,9 @@
 .breadcrumb-link {
     color: var(--color-Neutral-600);
 }
+
+@media(max-width:767px) {
+    .breadcrumb-item+.breadcrumb-item::before {
+        padding: 0 8px;
+    }
+}

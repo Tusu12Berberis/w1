@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# 2026-07-22 停用的舊 repo（原遠端 viteWebsite），不進版控
+.git-disabled-*
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

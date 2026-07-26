@@ -8,6 +8,11 @@
     background-color: transparent;
 }
 
+.btn-light:hover {
+    background-color: var(--color-Neutral-900);
+    color: var(--color-Neutral-White);
+}
+
 @media(max-width:576px) {
     .btn {
         padding: 8px 16px;

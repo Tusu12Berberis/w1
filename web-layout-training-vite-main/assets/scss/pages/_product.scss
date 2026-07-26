@@ -10,6 +10,19 @@
     width: calc(100% / 12 * 6);
 }
 
+@media(max-width:767px) {
+    .product-row {
+        margin-left: -12px;
+        margin-right: -12px;
+    }
+
+    .product-col {
+        width: 100%;
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+}
+
 .price-400 {
     color: var(--color-Primary-400);
 }
@@ -67,6 +80,28 @@ CSS 的 padding = Figma 的 padding − border 寬度
     text-align: center;
 }
 
+@media(max-width:767px) {
+    .Product-action .btn {
+        width: auto;
+    }
+
+    .Product-action .bi {
+        margin-right: 0px;
+    }
+
+    .Product-action .btn-dark {
+        flex-grow: 1;
+    }
+
+    .Product-action .btn-light {
+        width: 48px;
+        height: 48px;
+        padding: 0px;
+        border: none;
+        flex-shrink: 0;
+    }
+}
+
 .product-info p {
     font-weight: 400;
     font-size: 16px;
@@ -75,4 +110,17 @@ CSS 的 padding = Figma 的 padding − border 寬度
 
 .product-info {
     border-bottom: solid 1px var(--color-Neutral-300);
+}
+
+@media(max-width:767px) {
+    .product-md-row {
+        margin-left: -8px;
+        margin-right: -8px;
+    }
+
+    .product-md-col {
+        min-width: 316px;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
 }

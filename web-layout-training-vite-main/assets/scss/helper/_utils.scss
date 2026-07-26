@@ -67,6 +67,10 @@
     .H6-md {
         font-size: 16px;
     }
+
+    .label-md-sm {
+        font-size: 14px;
+    }
 }
 
 @media(max-width:576px) {
@@ -84,6 +88,10 @@
 
     .H6-sm {
         font-size: 16px;
+    }
+
+    .label-md-sm {
+        font-size: 14px;
     }
 }
 
@@ -114,6 +122,19 @@
     .d-md-none {
         display: none;
     }
+
+    .f-md-nowrap {
+        flex-wrap: nowrap;
+    }
+
+    .f-md-column {
+        flex-direction: column;
+    }
+
+    .f-md-row-reverse {
+        flex-direction: row-reverse;
+    }
+
 }
 
 @media(max-width:576px) {
@@ -141,6 +162,24 @@
 .link-underline {
     text-decoration: underline;
     text-underline-offset: 4px;
+}
+
+@media(max-width:767px) {
+    .md-justify-center {
+        justify-content: center;
+    }
+
+    .md-align-center {
+        align-items: center;
+    }
+
+    .md-text-conter {
+        text-align: center;
+    }
+
+    .overflow-x-md-auto {
+        overflow-x: auto;
+    }
 }
 
 /* 間距 */
@@ -247,19 +286,22 @@
         margin-bottom: 4px;
     }
 
-    .mr-mb-16 {
+    .mr-md-16 {
         margin-right: 16px;
     }
 
-    .mr-mb-0 {
+    .mr-md-0 {
         margin-right: 0px;
     }
 
-    .my-mb-12 {
+    .my-md-12 {
         margin-top: 12px;
         margin-bottom: 12px;
     }
 
+    .mb-md-0 {
+        margin-bottom: 0px;
+    }
 }
 
 @media(max-width:576px) {
@@ -395,6 +437,17 @@
 }
 
 @media(max-width:767px) {
+
+    .py-mb-40 {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .py-md-32 {
+        padding-top: 32px;
+        padding-bottom: 32px;
+    }
+
     .p-md-24 {
         padding: 24px;
     }
@@ -409,9 +462,9 @@
         padding-bottom: 12px;
     }
 
-    .py-md-32 {
-        padding-top: 32px;
-        padding-bottom: 32px;
+    .py-md-0 {
+        padding-top: 0px;
+        padding-bottom: 0px;
     }
 
     .pb-md-32 {
@@ -421,6 +474,7 @@
     .pt-md-32 {
         padding-top: 32px;
     }
+
 }
 
 @media(max-width:576px) {
@@ -457,6 +511,7 @@
 }
 
 /* 顏色工具 */
+
 .bg-200 {
     background-color: var(--color-Primary-200);
 }

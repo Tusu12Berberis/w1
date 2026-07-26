@@ -12,55 +12,55 @@
   <%- include('./layout/header'); -%>
 
     <main class="container">
-      <div class="row py-64 d-flex">
-        <div class="col-7">
-          <div class="product-row d-flex f-warp">
-            <div class="product-col mb-8">
+      <div class="row py-64 d-flex f-md-column py-md-0">
+        <div class="col-7 col-md-4">
+          <div class="product-row d-flex f-warp f-md-nowrap">
+            <div class="product-col mb-8  mb-md-24">
               <img
                 src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/refs/heads/main/2025-week2/image.png"
                 alt="Platform 404">
             </div>
-            <div class="product-col mb-8">
+            <div class="product-col mb-8 d-md-none">
               <img
                 src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/refs/heads/main/2025-week2/image-1.png"
                 alt="Platform 404">
             </div>
-            <div class="product-col mb-8">
+            <div class="product-col mb-8 d-md-none">
               <img
                 src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/refs/heads/main/2025-week2/image-2.png"
                 alt="Platform 404">
             </div>
-            <div class="product-col mb-8">
+            <div class="product-col mb-8 d-md-none">
               <img
                 src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/refs/heads/main/2025-week2/image-3.png"
                 alt="Platform 404">
             </div>
-            <div class="product-col mb-8">
+            <div class="product-col mb-8 d-md-none">
               <img
                 src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/refs/heads/main/2025-week2/image-4.png"
                 alt="Platform 404">
             </div>
-            <div class="product-col mb-8">
+            <div class="product-col mb-8 d-md-none">
               <img
                 src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/refs/heads/main/2025-week2/image-5.png"
                 alt="Platform 404">
             </div>
-            <div class="product-col">
+            <div class="product-col d-md-none">
               <img
                 src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/refs/heads/main/2025-week2/image-6.png"
                 alt="Platform 404">
             </div>
-            <div class="product-col">
+            <div class="product-col d-md-none">
               <img
                 src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/refs/heads/main/2025-week2/image-7.png"
                 alt="Platform 404">
             </div>
           </div>
         </div>
-        <div class="col-5">
+        <div class="col-5 col-md-4">
           <!-- 麵包屑導覽 -->
-          <nav class="mb-24">
-            <ol class="TW-Label-md d-flex">
+          <nav class="mb-24 mb-md-8">
+            <ol class="TW-Label-md d-flex label-md-sm">
               <li class="breadcrumb-item">
                 <a class="breadcrumb-link" href="index.html">首頁</a>
               </li>
@@ -76,11 +76,11 @@
             </ol>
           </nav>
           <!-- 產品資訊 -->
-          <h1 class="TW-Headings-H2 mb-16">
+          <h1 class="TW-Headings-H2 mb-16 H4-md mb-md-12">
             Platform 404
           </h1>
-          <div class="d-flex align-center mb-16">
-            <p class="TW-Headings-H5 price-400 mr-8">NT$2,600</p>
+          <div class="d-flex align-center mb-16 mb-md-12">
+            <p class="TW-Headings-H5 price-400 mr-8 H6-md">NT$2,600</p>
             <del class="TW-Paragraph-sm price-500">NT$3,200</del>
           </div>
           <section class="mb-32">
@@ -89,7 +89,7 @@
             <p class="TW-Paragraph-md">
               鞋身選用柔軟皮革材質，打造出清新卻不失個性的氛圍，並以鞋面透氣孔設計提升穿著體驗，兼顧質感與舒適度，適合日常長時間著用。無論是街頭穿搭、日常通勤或週末出遊都能輕鬆駕馭。</p>
           </section>
-          <section class=" mb-32">
+          <section class=" mb-32 mb-md-24">
             <h3 class="TW-Paragraph-md mb-8">
               顏色
             </h3>
@@ -110,7 +110,7 @@
 
           </section>
           <!-- 產品尺寸 -->
-          <section class=" mb-48">
+          <section class="mb-48 mb-md-24">
             <h3 class="TW-Paragraph-md mb-8">
               尺寸
             </h3>
@@ -128,8 +128,9 @@
             <p class="TW-Paragraph-sm text-red">僅剩 3 雙</p>
           </section>
           <!-- 收藏預約 -->
-          <div class="d-flex Product-action mb-32 TW-Label-md">
-            <button type="button" class="btn btn-light"><i class="bi bi-heart"></i>加入收藏</button>
+          <div class="d-flex Product-action mb-32 TW-Label-md f-md-row-reverse md-justify-center md-align-center">
+            <button type="button" class="btn btn-light"><i class="bi bi-heart"></i>
+              <span class="d-md-none">加入收藏</span></button>
             <button type="button" class="btn btn-dark"><i class="bi bi-handbag"></i>門市預約試穿</button>
           </div>
           <!-- 產品資訊 -->
@@ -156,10 +157,10 @@
           </ul>
         </div>
       </div>
-      <section class="py-48">
-        <h2 class="TW-Headings-H4 mb-16 py-9-5">你可能也喜歡...</h2>
-        <div class="row d-flex f-warp">
-          <div class="col-3">
+      <section class="py-48 py-mb-40">
+        <h2 class="TW-Headings-H4 mb-16 py-9-5 H5-md">你可能也喜歡...</h2>
+        <div class="row d-flex f-warp f-md-nowrap overflow-x-md-auto product-md-row">
+          <div class="col-3 product-md-col">
             <a href="product.html">
               <img class="mb-12"
                 src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/refs/heads/main/2025-week2/product-2.png"
@@ -168,7 +169,7 @@
               <p class="TW-Label-md">NT$2,600</p>
             </a>
           </div>
-          <div class="col-3">
+          <div class="col-3 product-md-col">
             <a href="product.html">
               <img class="mb-12"
                 src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/refs/heads/main/2025-week2/product-3.png"
@@ -177,7 +178,7 @@
               <p class="TW-Label-md">NT$4,000</p>
             </a>
           </div>
-          <div class="col-3">
+          <div class="col-3 product-md-col">
             <a href="product.html">
               <img class="mb-12"
                 src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/refs/heads/main/2025-week2/product-4.png"
@@ -186,7 +187,7 @@
               <p class="TW-Label-md">NT$3,200</p>
             </a>
           </div>
-          <div class="col-3">
+          <div class="col-3 product-md-col">
             <a href="product.html">
               <img class="mb-12"
                 src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/refs/heads/main/2025-week2/product-7.png"
