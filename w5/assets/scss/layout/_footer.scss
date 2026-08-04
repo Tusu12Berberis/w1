@@ -1,0 +1,10 @@
+.logo {
+  width: 152px;
+}
+
+.search {
+  width: 100%;
+  /* 先要求「能多寬就多寬」 */
+  max-width: 416px;
+  /* 但最多 416 */
+}
