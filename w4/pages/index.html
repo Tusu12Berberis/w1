@@ -6,6 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>index</title>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 
 <body>
@@ -36,7 +37,7 @@
             相信，美不是炫耀，而是由內而外的呼吸——一雙鞋，剛好說出你心中的樣子。</p>
         </div>
       </section>
-      <section class="mb-48 mb-md-32">
+      <section class="mb-48 mb-md-32" data-aos="fade-up" data-aos-duration="3000">
         <div class="container-story border pb-48 pb-md-32">
           <h2 class="TW-Headings-H4 mb-24 H5-md mb-md-16">品牌歷程</h2>
           <ol>
@@ -55,7 +56,7 @@
           </ol>
         </div>
       </section>
-      <section class="mb-48 mb-md-32">
+      <section class="mb-48 mb-md-32" data-aos="fade-up" data-aos-duration="3000">
         <div class="container-story border pb-48 pb-md-32">
           <h2 class="TW-Headings-H4 mb-24 H5-md mb-md-16">品牌理念</h2>
           <ul>
@@ -65,7 +66,7 @@
           </ul>
         </div>
       </section>
-      <section class="mb-64 mb-md-32">
+      <section class="mb-64 mb-md-32" data-aos="fade-up" data-aos-duration="3000">
         <div class="container-story border pb-48 pb-md-32">
           <h2 class="TW-Headings-H4 mb-24 H5-md mb-md-16">品牌小故事</h2>
           <ul>
@@ -86,8 +87,14 @@
     </main>
 
     <%- include('./layout/footer'); -%>
-
+      <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
       <script type="module" src="../main.js"></script>
+      <script>
+        window.addEventListener('load', () => {
+          AOS.init();
+        });
+      </script>
+
       <!-- 可以寫很多項目，但切版班先不用 -->
 </body>
 
