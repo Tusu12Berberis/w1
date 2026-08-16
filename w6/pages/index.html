@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>index</title>
+</head>
+
+<body>
+  <%- include('./layout/header'); -%>
+
+    <main class="bg-hero">
+      <section class="banner">
+        <div class="container">
+          <div class="py-8 py-lg-9">
+            <h2 class="fs-lg-1 fw-bold h2 mb-4">探索 AI 工具</h2>
+            <p class="fs-6 fs-lg-5 text-neutral-200">發現 5,000+ 個能改變你生活方式的智慧應用</p>
+          </div>
+        </div>
+      </section>
+      <section class="py-6 py-lg-8">
+        <div class="container">
+          <div class="d-flex align-items-baseline">
+            <h3 class="h4 fs-lg-3 me-2">所有工具</h3>
+            <p class="text-neutral-200 me-1">共</p>
+            <p class="text-neutral-200 me-1">5,316</p>
+            <p class="text-neutral-200 me-1">項結果</p>
+            <div class="d-none d-lg-block ms-lg-auto">
+              <a href="#" class="py-2 text-decoration-none me-3">最新上架</a>
+              <div class="vr align-self-center" style="height: 24px;"></div>
+              <a href="#" class="py-2 text-decoration-none ms-3">最熱門</a>
+            </div>
+
+            <div class="dropdown d-lg-none d-block ms-auto sort-menu">
+              <a class="text-white text-decoration-none" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false" data-bs-offset="0,8"> <i class="bi bi-sort-down-alt me-1"></i>排序
+
+              </a>
+
+              <ul class="dropdown-menu bg-white bg-opacity-8 p-2">
+                <li><a class="dropdown-item text-white p-2 rounded-1 mb-2" href="#">最新上架</a></li>
+                <li><a class="dropdown-item text-white p-2 rounded-1 mb-2" href="#">最熱門</a></li>
+
+              </ul>
+            </div>
+
+
+          </div>
+          <div class="row">
+            <div class="col-lg-3">
+
+            </div>
+            <div class="col-lg-9">
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+    </main>
+
+
+
+    <%- include('./layout/footer'); -%>
+
+      <script type="module" src="../main.js"></script>
+</body>
+
+</html>

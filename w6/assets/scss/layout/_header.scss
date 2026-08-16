@@ -1,0 +1,74 @@
+.logo {
+  width: 152px;
+}
+
+// 手機版
+.offcanvas-body {
+  .dropdown-menu {
+    display: block;
+  }
+
+  .dropdown-item:hover {
+    background-color: rgba($white, 0.08);
+  }
+}
+
+// 電腦版
+@media (min-width: 992px) {
+  .offcanvas-body {
+    .dropdown-menu:not(.show) {
+      display: none;
+    }
+
+    .dropdown-menu {
+      border: 1px solid rgba($white, 0.12);
+      backdrop-filter: blur(24px);
+    }
+
+    .dropdown-item {
+      min-width: 224px;
+    }
+  }
+}
+
+.offcanvas {
+  backdrop-filter: blur(24px);
+}
+
+// 電腦版
+@media (min-width: 992px) {
+  .offcanvas {
+    backdrop-filter: unset;
+  }
+
+  // 這一段是AI幫我找的，但我還是不知道為什麼會發生~~~~
+  // Bootstrap 內建 .navbar-expand-lg .offcanvas { flex-grow: 1; } 優先權是
+  // (0,2,0)，比單純 .offcanvas { flex-grow: 0 } 的 (0,1,0) 高，寫在後面也贏不了。
+  // 這裡用同樣的選擇器結構把它蓋掉，offcanvas 才會停止吃掉所有剩餘空間，
+  // 讓 dropdown/搜尋框自然貼齊，不會被硬推到最右邊。
+  .navbar-expand-lg .offcanvas {
+    flex-grow: 0;
+  }
+
+  // navbar 的 .container 預設 justify-content: space-between，
+  // 會把每個直接子元素平均推到最大間距（包括 dropdown 跟搜尋框之間）。
+  // 設計稿要 logo/dropdown/搜尋框互相靠攏，只有登入按鈕被推到最右邊，
+  // 所以改成 flex-start，讓左側元素自然貼齊，右側用 ms-lg-auto 單獨推開。
+  nav.navbar>.container {
+    justify-content: flex-start;
+  }
+}
+
+.navarb-control-input {
+  padding: 7px 45px 7px 37px;
+  min-width: 300px;
+}
+
+.navarb-control-icon {
+  left: 13px;
+}
+
+.w-btn {
+  width: 40px;
+  height: 40px;
+}
