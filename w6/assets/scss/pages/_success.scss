@@ -5,3 +5,33 @@
     background-repeat: no-repeat;
 
 }
+
+.tool-info {
+    .card {
+        max-width: 351px;
+        backdrop-filter: blur(24px);
+    }
+
+    // 這裡靠AI找問題，原本用row→col-sm-3和9，但發現比例完全不對。不曉得還有什麼其他方法？
+    dl {
+        display: grid;
+        grid-template-columns: 101px 1fr;
+        row-gap: 1rem;
+        column-gap: 1rem;
+    }
+}
+
+.card-info {
+    backdrop-filter: unset;
+}
+
+// 電腦版
+
+@media(min-width: 992px) {
+    .tool-info {
+        .card {
+            max-width: 636px;
+
+        }
+    }
+}

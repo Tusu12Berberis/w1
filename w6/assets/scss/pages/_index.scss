@@ -23,3 +23,30 @@
   }
 
 }
+
+.w-list {
+  width: 306px;
+}
+
+.brand-info {
+  .card {
+    border: 1px solid rgba($white, 0.12);
+    backdrop-filter: blur(24px);
+  }
+
+  .card-text {
+    display: -webkit-box; //← 切換成特殊的盒子模式
+    -webkit-box-orient: vertical; //← 內容垂直堆
+    -webkit-line-clamp: 2; //← 留幾行（設計稿 48px ÷ 24 行高 = 2）
+    overflow: hidden; //← 超出的藏起來
+  }
+}
+
+// 頁碼
+
+
+.page-link {
+  width: 40px;
+  height: 40px;
+  text-align: center
+}
