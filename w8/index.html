@@ -6,8 +6,8 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>index</title>
-  <script type="module" crossorigin src="/hexschool-homework/w8/assets/main-CS3uxQ3e.js"></script>
-  <link rel="stylesheet" crossorigin href="/hexschool-homework/w8/assets/main-DOI19qNX.css">
+  <script type="module" crossorigin src="/hexschool-homework/w8/assets/main-C4O52YYc.js"></script>
+  <link rel="stylesheet" crossorigin href="/hexschool-homework/w8/assets/main-DRBmsWhx.css">
 </head>
 
 <body>
@@ -93,8 +93,6 @@
             </div>
             <p class="fw-medium text-neutral-400">選擇時間</p>
           </div>
-
-
         </div>
 
         <div class="d-flex align-items-center mb-8 mb-lg-11">
@@ -104,10 +102,14 @@
           <a href="#" class="fw-bold text-primary-dark">返回房源</a>
         </div>
         <section>
-          <div class="row">
+          <div class="row gx-8">
             <div class="col-lg-4 order-lg-2 mb-8 mb-lg-0">
-              <div class="card rounded-6 overflow-hidden">
-                <img src="/hexschool-homework/w8/assets/search-house9-CiqMWYyL.png" class="d-none d-lg-block" alt="search-house9">
+              <div class="card rounded-6 border border-2 border-white overflow-hidden shadow">
+                <div class="housemap d-none d-lg-block">
+                  <img src="/hexschool-homework/w8/assets/search-house9-CiqMWYyL.png" class="house-img object-fit-cover" alt="search-house9">
+                  <p class="text-primary-dark fw-medium rounded-pill bg-white border py-1 px-7 house-tage">
+                    公寓</p>
+                </div>
                 <div class="card-body px-7 px-lg-8 py-8">
                   <h5 class="fs-5-m fs-lg-5 text-dark mb-1">現代豪華公寓</h5>
                   <div class="d-flex align-items-center mb-6">
@@ -116,17 +118,48 @@
                     </span>
                     <p class="fs-sm fw-medium">台北市信義區</p>
                   </div>
-                  <div class="d-flex">
-                    <span class="text-primary fw-bold fs-5-m fs-lg-5">NT$</span>
-                    <p class="text-primary-dark">1,500</p>
-                    <span class=" text-primary fw-bold fs-5-m">萬</span>
+                  <div class="d-flex align-items-end mb-6 mb-lg-11">
+                    <span class="text-primary fw-bold fs-5-m fs-lg-5 me-5">NT$</span>
+                    <h3 class="text-primary-dark fs-3-m fs-lg-3">1,500</h3>
+                    <span class=" text-primary fw-bold fs-5-m ms-5">萬</span>
+                  </div>
+                  <!-- 資訊三個tag -->
+                  <div class="d-flex align-items-center">
+
+                    <div class="d-flex align-items-center me-2 me-lg-5">
+                      <div
+                        class="border border-primary-light rounded-pill d-flex align-items-center px-6 px-lg-8 py-1 py-lg-2">
+                        <span class="material-symbols-outlined me-2">
+                          bed
+                        </span>
+                        <p class="text-primary-dark fw-bold">3</p>
+                      </div>
+                    </div>
+                    <div class="d-flex align-items-center me-2 me-lg-5">
+                      <div
+                        class="border border-primary-light rounded-pill d-flex align-items-center px-6 px-lg-8 py-1 py-lg-2">
+                        <span class="material-symbols-outlined me-2">
+                          shower
+                        </span>
+                        <p class="text-primary-dark fw-bold">2</p>
+                      </div>
+                    </div>
+                    <div class="d-flex align-items-center me-2 me-lg-5">
+                      <div
+                        class="border border-primary-light rounded-pill d-flex align-items-center px-6 px-lg-8 py-1 py-lg-2">
+                        <span class="material-symbols-outlined me-2">
+                          crop_square
+                        </span>
+                        <p class="text-primary-dark fw-bold">45坪</p>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
             <div class="col-lg-8 order-lg-1">
-              <div class="card rounded-6 border border-2">
-                <div class="py-8 py-lg-11 px-7 px-lg-11 ">
+              <div class="card rounded-6 border border-2 border-white shadow banner-card-bg">
+                <div class="py-8 py-lg-11 px-7 px-lg-11">
                   <h1 class=" fs-2-m fs-lg-2 text-primary-dark mb-8 mb-lg-11">預約看房流程</h1>
                   <div class="py-lg-8 text-center">
                     <img src="/hexschool-homework/w8/assets/check-CPZTbJSE.png" class="mb-8 mb-lg-11 " alt="check">
@@ -134,7 +167,7 @@
                   <div class="mb-11">
                     <div class=" d-flex mb-6 mb-lg-8 align-items-lg-center">
                       <div class="me-4 me-lg-8">
-                        <p class="fs-2-m fs-lg-xl fw-bold text-secondary-light lh-1">1.</p>
+                        <p class="fs-2-m fs-lg-xl fw-bold text-secondary-light lh-tight">1.</p>
                       </div>
                       <div>
                         <h6 class="text-primary mt-2 mb-1 mt-lg-4">填寫預約資訊</h6>
@@ -143,7 +176,7 @@
                     </div>
                     <div class="d-flex mb-6 mb-lg-8">
                       <div class="me-4 me-lg-8">
-                        <p class="fs-2-m fs-lg-xl fw-bold text-secondary-light lh-1">2.</p>
+                        <p class="fs-2-m fs-lg-xl fw-bold text-secondary-light lh-tight">2.</p>
                       </div>
                       <div>
                         <h6 class="text-primary mt-2 mb-1 mt-lg-4">專業顧問聯繫您</h6>
@@ -152,7 +185,7 @@
                     </div>
                     <div class="d-flex">
                       <div class="me-4 me-lg-8">
-                        <p class="fs-2-m fs-lg-xl fw-bold text-secondary-light lh-1">3.</p>
+                        <p class="fs-2-m fs-lg-xl fw-bold text-secondary-light lh-tight">3.</p>
                       </div>
                       <div>
                         <h6 class="text-primary mt-2 mb-1 mt-lg-4">填寫預約資訊</h6>
@@ -178,7 +211,7 @@
 
 
         </section>
-        </section>
+
 
       </div>
     </main>
