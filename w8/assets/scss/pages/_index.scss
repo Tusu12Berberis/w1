@@ -1,0 +1,55 @@
+.banner {
+  height: 200px;
+  background-image: url("/assets/images/HeroImage_m.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+@media(min-width:992px) {
+  .banner {
+    height: 400px;
+    background-image: url("/assets/images/HeroImage.png");
+  }
+}
+
+.progress-container {
+  max-width: 343px;
+  width: 100%;
+  position: relative;
+
+  .step-line {
+    position: absolute;
+    height: 2px;
+    top: 19px;
+    left: 12.95%;
+    right: 12.95%;
+  }
+
+  .circle {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+}
+
+@media(min-width:992px) {
+  .progress-container {
+    max-width: 636px;
+  }
+
+}
+
+
+.step-item {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 1;
+  border: 2px;
+}

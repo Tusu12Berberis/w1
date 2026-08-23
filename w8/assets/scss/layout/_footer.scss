@@ -1,0 +1,44 @@
+.footer-bg {
+  background-image: url("/assets/images/bg_footer_m.png");
+  background-repeat: no-repeat;
+  margin-top: 88px;
+}
+
+@media(min-width:992px) {
+  .footer-bg {
+    background-image: url("/assets/images/bg_footer.png");
+    margin-bottom: 0px;
+    margin-top: 0px;
+    background-position: left bottom;
+  }
+
+}
+
+.foot-logo {
+  min-width: 240px;
+  margin-top: 72px;
+}
+
+@media(min-width:992px) {
+  .foot-logo {
+    min-width: 416px;
+    margin-top: 120px;
+  }
+}
+
+.btn-social {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1;
+}
+
+@media(min-width:992px) {
+  .footer-menu-content {
+    max-width: 436px;
+  }
+}

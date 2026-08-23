@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>index</title>
+</head>
+
+<body>
+  <%- include('./layout/header'); -%>
+    <main>
+      <section class="banner rounded-6 m-lg-11 mx-6"></section>
+      <div class="container py-12 py-lg-0 pt-lg-18 pb-lg-20">
+
+        <div class="progress-container d-flex justify-content-between align-items-center mx-auto mb-11">
+          <!-- 進度條 -->
+          <div class="step-line bg-neutral-400"></div>
+          <!-- 步驟 -->
+          <div class="step-item me-8">
+            <div class="bg-primary rounded-circle circle mb-4">
+              <span class="text-white fs-6-m fw-bold">1</span>
+            </div>
+            <p class="fw-medium text-primary-dark">了解流程</p>
+          </div>
+          <div class="step-item me-8">
+            <div class="bg-neutral-100 rounded-circle border-neutral-400 border border-2 circle mb-4">
+              <span class="text-primary fs-6-m fw-bold">2</span>
+            </div>
+            <p class="fw-medium text-neutral-400">填寫資料</p>
+          </div>
+
+          <div class="step-item">
+            <div class="bg-neutral-100 rounded-circle border-neutral-400 border border-2 circle mb-4">
+              <span class="text-primary fs-6-m fw-bold">3</span>
+            </div>
+            <p class="fw-medium text-neutral-400">選擇時間</p>
+          </div>
+
+
+        </div>
+
+        <div class="d-flex align-items-center mb-8 mb-lg-11">
+          <span class="material-symbols-outlined me-2">
+            arrow_left_alt
+          </span>
+          <a href="#" class="fw-bold text-primary-dark">返回房源</a>
+        </div>
+        <section>
+          <div class="row">
+            <div class="col-lg-4 order-lg-2 mb-8 mb-lg-0">
+              <div class="card rounded-6 overflow-hidden">
+                <img src="/assets/images/search-house9.png" class="d-none d-lg-block" alt="search-house9">
+                <div class="card-body px-7 px-lg-8 py-8">
+                  <h5 class="fs-5-m fs-lg-5 text-dark mb-1">現代豪華公寓</h5>
+                  <div class="d-flex align-items-center mb-6">
+                    <span class="material-symbols-outlined text-primary fs-6">
+                      location_on
+                    </span>
+                    <p class="fs-sm fw-medium">台北市信義區</p>
+                  </div>
+                  <div class="d-flex">
+                    <span class="text-primary fw-bold fs-5-m fs-lg-5">NT$</span>
+                    <p class="text-primary-dark">1,500</p>
+                    <span class=" text-primary fw-bold fs-5-m">萬</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-8 order-lg-1">
+              <div class="card rounded-6 border border-2">
+                <div class="py-8 py-lg-11 px-7 px-lg-11 ">
+                  <h1 class=" fs-2-m fs-lg-2 text-primary-dark mb-8 mb-lg-11">預約看房流程</h1>
+                  <div class="py-lg-8 text-center">
+                    <img src="/assets/images/check.png" class="mb-8 mb-lg-11 " alt="check">
+                  </div>
+                  <div class="mb-11">
+                    <div class=" d-flex mb-6 mb-lg-8 align-items-lg-center">
+                      <div class="me-4 me-lg-8">
+                        <p class="fs-2-m fs-lg-xl fw-bold text-secondary-light lh-1">1.</p>
+                      </div>
+                      <div>
+                        <h6 class="text-primary mt-2 mb-1 mt-lg-4">填寫預約資訊</h6>
+                        <p class="fw-medium">告訴我們您的基本資料和偏好時間。這只是起點，沒有任何約束力！</p>
+                      </div>
+                    </div>
+                    <div class="d-flex mb-6 mb-lg-8">
+                      <div class="me-4 me-lg-8">
+                        <p class="fs-2-m fs-lg-xl fw-bold text-secondary-light lh-1">2.</p>
+                      </div>
+                      <div>
+                        <h6 class="text-primary mt-2 mb-1 mt-lg-4">專業顧問聯繫您</h6>
+                        <p class="fw-medium">我們的專業房地產顧問會在 24 小時內與您聯繫，確認看房時間並回答您的問題。</p>
+                      </div>
+                    </div>
+                    <div class="d-flex">
+                      <div class="me-4 me-lg-8">
+                        <p class="fs-2-m fs-lg-xl fw-bold text-secondary-light lh-1">3.</p>
+                      </div>
+                      <div>
+                        <h6 class="text-primary mt-2 mb-1 mt-lg-4">填寫預約資訊</h6>
+                        <p class="fw-medium">告訴我們您的基本資料和偏好時間。這只是起點，沒有任何約束力！</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex justify-content-center align-itmes-center">
+                    <a href="#" class="btn btn-standard btn-primary text-white">開始預約<span
+                        class="material-symbols-outlined text-white">
+                        arrow_right_alt
+                      </span></a>
+                  </div>
+
+
+                </div>
+
+
+              </div>
+            </div>
+
+          </div>
+
+
+        </section>
+        </section>
+
+      </div>
+    </main>
+
+
+    <%- include('./layout/footer'); -%>
+
+      <script type="module" src="../main.js"></script>
+</body>
+
+</html>
