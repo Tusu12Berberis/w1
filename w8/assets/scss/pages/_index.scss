@@ -68,7 +68,16 @@
   right: 16px;
 }
 
-// .banner-text-bg {
-//   background-image: url("/assets/images/display.png");
-//   background-repeat: no-repeat;
-// }
+.banner-card-bg {
+  background-image: url("/assets/images/display.png");
+  background-repeat: no-repeat;
+  background-size: 205px 120px;
+  background-position: right top -50px;
+}
+
+@media(min-width:992px) {
+  .banner-card-bg {
+    background-size: 287px 168px;
+    background-position: right top -65px;
+  }
+}
